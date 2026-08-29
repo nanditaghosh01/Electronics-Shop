@@ -1788,3 +1788,19 @@ html, body {
 * {
   transition: 0.2s ease;
 }
+/* ============================================================
+   NORMAL BROWSER CURSOR
+   Custom cursor disabled for better stability/performance
+   ============================================================ */
+
+html,
+body,
+* {
+  cursor: auto !important;
+}
+
+/* Hide old custom cursor elements */
+#cursor-dot,
+#cursor-ring {
+  display: none !important;
+}
